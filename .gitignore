@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
+.venv/
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# AI Models
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Logs
+*.log

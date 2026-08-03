@@ -1,0 +1,29 @@
+{
+    "objects": [
+        {
+            "rectangle": {
+                "x": 0,
+                "y": 3,
+                "w": 225,
+                "h": 220
+            },
+            "object": "Lion",
+            "confidence": 0.596,
+            "parent": {
+                "object": "mammal",
+                "confidence": 0.972,
+                "parent": {
+                    "object": "animal",
+                    "confidence": 0.972
+                }
+            }
+        }
+    ],
+    "requestId": "f95f031a-6ecb-4541-bfd6-61a38dfaab44",
+    "metadata": {
+        "height": 225,
+        "width": 225,
+        "format": "Jpeg"
+    },
+    "modelVersion": "2021-04-01"
+}

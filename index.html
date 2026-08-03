@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure AI Vision Studio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Azure AI | Vision Studio</h1>
+    </header>
+    <nav>
+        <ul>
+            <li>Featured</li>
+            <li>Optical character recognition</li>
+            <li>Spatial analysis</li>
+            <li>Face</li>
+            <li>Image analysis</li>
+        </ul>
+    </nav>
+    <main>
+        <div class="card-container">
+            <div class="card">
+                <h3>Video Retrieval and Summary</h3>
+                <p>Generate a brief summary of the main points shown in video. Locate specific keywords and jump to the relevant section.</p>
+                <button onclick="tryAction('Video Retrieval and Summary')">Try it out</button>
+            </div>
+            <div class="card">
+                <h3>Recognize products on shelves</h3>
+                <p>Identify products on shelves, gaps in product availability, and compliance for planograms.</p>
+                <button onclick="tryAction('Recognize products on shelves')">Try it out</button>
+            </div>
+            <div class="card">
+                <h3>Customize models with images</h3>
+                <p>Create custom image classification and object detection models with images using Vision Studio and Azure ML.</p>
+                <button onclick="startProject('Customize models with images')">Start a project</button>
+            </div>
+            <div class="card">
+                <h3>Search photos with image retrieval</h3>
+                <p>Retrieve specific moments within your photo album, such as a wedding, your pet, or your favorite city.</p>
+                <button onclick="tryAction('Search photos with image retrieval')">Try it out</button>
+            </div>
+            <div class="card">
+                <h3>Add dense captions to images</h3>
+                <p>Generate human-readable captions for all important objects detected in your image.</p>
+                <button onclick="tryAction('Add dense captions to images')">Try it out</button>
+            </div>
+            <div class="card">
+                <h3>Remove backgrounds from images</h3>
+                <p>Easily remove the background and preserve foreground elements in your image.</p>
+                <button onclick="tryAction('Remove backgrounds from images')">Try it out</button>
+            </div>
+            <div class="card">
+                <h3>Add captions to images</h3>
+                <p>Generate a human-readable sentence that describes the content of an image.</p>
+                <button onclick="tryAction('Add captions to images')">Try it out</button>
+            </div>
+            <div class="card">
+                <h3>Detect common objects in images</h3>
+                <p>Recognize the location of objects of interest in an image and assign them a label.</p>
+                <button onclick="tryAction('Detect common objects in images')">Try it out</button>
+            </div>
+        </div>
+    </main>
+    <script src="scripts.js"></script>
+</body>
+</html>
